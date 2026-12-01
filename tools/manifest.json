@@ -1,0 +1,1110 @@
+[
+ {
+  "out": "ambiences/amb_park_01.ogg",
+  "kind": "ambience",
+  "desc": "Parc au crépuscule : vent léger dans les roseaux et feuillages, oiseaux",
+  "src": "fs:573208",
+  "start": 2,
+  "end": 76
+ },
+ {
+  "out": "ambiences/amb_park_02.ogg",
+  "kind": "ambience",
+  "desc": "Parc : vent dans les arbres, feuilles mortes, oiseaux épars",
+  "src": "fs:171698",
+  "start": 10,
+  "end": 104
+ },
+ {
+  "out": "ambiences/amb_park_03.ogg",
+  "kind": "ambience",
+  "desc": "Parc en soirée de printemps, oiseaux, ambiance ouverte",
+  "src": "fs:805344",
+  "start": 20,
+  "end": 114
+ },
+ {
+  "out": "ambiences/amb_street_01.ogg",
+  "kind": "ambience",
+  "desc": "Banlieue la nuit : autoroute lointaine, bourdonnement urbain",
+  "src": "fs:333086",
+  "start": 1,
+  "end": 79
+ },
+ {
+  "out": "ambiences/amb_street_02.ogg",
+  "kind": "ambience",
+  "desc": "Nuit d'été en ville : climatiseurs, rares voitures au loin",
+  "src": "fs:835896",
+  "start": 2,
+  "end": 86
+ },
+ {
+  "out": "ambiences/amb_street_03.ogg",
+  "kind": "ambience",
+  "desc": "Ville calme la nuit : bourdonnement lointain du trafic",
+  "src": "fs:385104",
+  "start": 30,
+  "end": 124
+ },
+ {
+  "out": "ambiences/amb_rain_01.ogg",
+  "kind": "ambience",
+  "desc": "Pluie légère en campagne, sans autre bruit",
+  "src": "fs:200273",
+  "start": 1,
+  "end": 94
+ },
+ {
+  "out": "ambiences/amb_rain_02.ogg",
+  "kind": "ambience",
+  "desc": "Pluie légère",
+  "src": "fs:607070",
+  "start": 1,
+  "end": 85
+ },
+ {
+  "out": "ambiences/amb_rain_03.ogg",
+  "kind": "ambience",
+  "desc": "Pluie légère dans une cour d'immeuble (urbain)",
+  "src": "fs:171980",
+  "start": 20,
+  "end": 114
+ },
+ {
+  "out": "ambiences/amb_forest_night_01.ogg",
+  "kind": "ambience",
+  "desc": "Forêt la nuit : grillons, insectes",
+  "src": "fs:662095",
+  "start": 1,
+  "end": 77
+ },
+ {
+  "out": "ambiences/amb_forest_night_02.ogg",
+  "kind": "ambience",
+  "desc": "Nuit venteuse : rafales dans de grands arbres",
+  "src": "fs:408266",
+  "start": 10,
+  "end": 104
+ },
+ {
+  "out": "ambiences/amb_forest_night_03.ogg",
+  "kind": "ambience",
+  "desc": "Brise nocturne en forêt, grillons",
+  "src": "fs:699141",
+  "start": 1,
+  "end": 81
+ },
+ {
+  "out": "ambiences/amb_hangar_01.ogg",
+  "kind": "ambience",
+  "desc": "Hangar abandonné : souffle, tôle qui grince",
+  "src": "fs:240895",
+  "start": 30,
+  "end": 124
+ },
+ {
+  "out": "ambiences/amb_hangar_02.ogg",
+  "kind": "ambience",
+  "desc": "Hangar : ventilation d'entrepôt + néons qui bourdonnent (mixage)",
+  "layers": [
+   {
+    "src": "fs:427861",
+    "start": 10,
+    "end": 89
+   },
+   {
+    "src": "fs:454098",
+    "start": 1,
+    "end": 80,
+    "gain": -26
+   }
+  ]
+ },
+ {
+  "out": "ambiences/amb_hangar_03.ogg",
+  "kind": "ambience",
+  "desc": "Hangar : vent dans un entrepôt + néons (mixage)",
+  "layers": [
+   {
+    "src": "fs:690009",
+    "start": 2,
+    "end": 81
+   },
+   {
+    "src": "fs:454098",
+    "start": 2,
+    "end": 81,
+    "gain": -14
+   }
+  ]
+ },
+ {
+  "out": "girl/girl_step_grass_01.ogg",
+  "kind": "sfx",
+  "desc": "Pas sur herbe",
+  "src": "kenney:impact-sounds/Audio/footstep_grass_000.ogg"
+ },
+ {
+  "out": "girl/girl_step_grass_02.ogg",
+  "kind": "sfx",
+  "desc": "Pas sur herbe",
+  "src": "kenney:impact-sounds/Audio/footstep_grass_001.ogg"
+ },
+ {
+  "out": "girl/girl_step_grass_03.ogg",
+  "kind": "sfx",
+  "desc": "Pas sur herbe",
+  "src": "kenney:impact-sounds/Audio/footstep_grass_002.ogg"
+ },
+ {
+  "out": "girl/girl_step_grass_04.ogg",
+  "kind": "sfx",
+  "desc": "Pas sur herbe",
+  "src": "kenney:impact-sounds/Audio/footstep_grass_003.ogg"
+ },
+ {
+  "out": "girl/girl_step_grass_05.ogg",
+  "kind": "sfx",
+  "desc": "Pas sur herbe",
+  "src": "kenney:impact-sounds/Audio/footstep_grass_004.ogg"
+ },
+ {
+  "out": "girl/girl_step_asphalt_01.ogg",
+  "kind": "sfx",
+  "desc": "Pas sur bitume",
+  "src": "kenney:impact-sounds/Audio/footstep_concrete_000.ogg"
+ },
+ {
+  "out": "girl/girl_step_asphalt_02.ogg",
+  "kind": "sfx",
+  "desc": "Pas sur bitume",
+  "src": "kenney:impact-sounds/Audio/footstep_concrete_001.ogg"
+ },
+ {
+  "out": "girl/girl_step_asphalt_03.ogg",
+  "kind": "sfx",
+  "desc": "Pas sur bitume",
+  "src": "kenney:impact-sounds/Audio/footstep_concrete_002.ogg"
+ },
+ {
+  "out": "girl/girl_step_asphalt_04.ogg",
+  "kind": "sfx",
+  "desc": "Pas sur bitume",
+  "src": "kenney:impact-sounds/Audio/footstep_concrete_003.ogg"
+ },
+ {
+  "out": "girl/girl_step_asphalt_05.ogg",
+  "kind": "sfx",
+  "desc": "Pas sur bitume",
+  "src": "kenney:impact-sounds/Audio/footstep_concrete_004.ogg"
+ },
+ {
+  "out": "girl/girl_step_wood_01.ogg",
+  "kind": "sfx",
+  "desc": "Pas sur bois",
+  "src": "kenney:impact-sounds/Audio/footstep_wood_000.ogg"
+ },
+ {
+  "out": "girl/girl_step_wood_02.ogg",
+  "kind": "sfx",
+  "desc": "Pas sur bois",
+  "src": "kenney:impact-sounds/Audio/footstep_wood_001.ogg"
+ },
+ {
+  "out": "girl/girl_step_wood_03.ogg",
+  "kind": "sfx",
+  "desc": "Pas sur bois",
+  "src": "kenney:impact-sounds/Audio/footstep_wood_002.ogg"
+ },
+ {
+  "out": "girl/girl_step_wood_04.ogg",
+  "kind": "sfx",
+  "desc": "Pas sur bois",
+  "src": "kenney:impact-sounds/Audio/footstep_wood_003.ogg"
+ },
+ {
+  "out": "girl/girl_step_wood_05.ogg",
+  "kind": "sfx",
+  "desc": "Pas sur bois",
+  "src": "kenney:impact-sounds/Audio/footstep_wood_004.ogg"
+ },
+ {
+  "out": "girl/girl_step_gravel_01.ogg",
+  "kind": "sfx",
+  "desc": "Pas sur gravier",
+  "src": "fs:854495",
+  "event": 1
+ },
+ {
+  "out": "girl/girl_step_gravel_02.ogg",
+  "kind": "sfx",
+  "desc": "Pas sur gravier",
+  "src": "fs:854495",
+  "event": 7
+ },
+ {
+  "out": "girl/girl_step_gravel_03.ogg",
+  "kind": "sfx",
+  "desc": "Pas sur gravier",
+  "src": "fs:854495",
+  "event": 11
+ },
+ {
+  "out": "girl/girl_step_gravel_04.ogg",
+  "kind": "sfx",
+  "desc": "Pas sur gravier",
+  "src": "fs:854495",
+  "event": 13
+ },
+ {
+  "out": "girl/girl_step_metal_01.ogg",
+  "kind": "sfx",
+  "desc": "Pas sur sol métallique (résonant)",
+  "src": "fs:463811"
+ },
+ {
+  "out": "girl/girl_step_metal_02.ogg",
+  "kind": "sfx",
+  "desc": "Pas sur structure métallique",
+  "src": "fs:834029",
+  "event": 3
+ },
+ {
+  "out": "girl/girl_step_metal_03.ogg",
+  "kind": "sfx",
+  "desc": "Pas sur structure métallique",
+  "src": "fs:834029",
+  "event": 4
+ },
+ {
+  "out": "girl/girl_step_metal_04.ogg",
+  "kind": "sfx",
+  "desc": "Pas sur escalier métallique",
+  "src": "fs:698697",
+  "event": 2
+ },
+ {
+  "out": "girl/girl_step_puddle_01.ogg",
+  "kind": "sfx",
+  "desc": "Pas dans une flaque",
+  "src": "fs:531566",
+  "event": 2
+ },
+ {
+  "out": "girl/girl_step_puddle_02.ogg",
+  "kind": "sfx",
+  "desc": "Pas dans une flaque",
+  "src": "fs:531566",
+  "event": 3
+ },
+ {
+  "out": "girl/girl_step_puddle_03.ogg",
+  "kind": "sfx",
+  "desc": "Pas dans une flaque",
+  "src": "fs:531566",
+  "event": 8
+ },
+ {
+  "out": "girl/girl_step_puddle_04.ogg",
+  "kind": "sfx",
+  "desc": "Pas dans une flaque",
+  "src": "fs:861369",
+  "event": 2
+ },
+ {
+  "out": "girl/girl_jump_01.ogg",
+  "kind": "sfx",
+  "desc": "Impulsion de saut",
+  "src": "fs:422868"
+ },
+ {
+  "out": "girl/girl_jump_02.ogg",
+  "kind": "sfx",
+  "desc": "Saut : froissement de vêtement",
+  "src": "kenney:rpg-audio/Audio/cloth1.ogg"
+ },
+ {
+  "out": "girl/girl_jump_03.ogg",
+  "kind": "sfx",
+  "desc": "Saut : froissement de vêtement",
+  "src": "kenney:rpg-audio/Audio/cloth3.ogg"
+ },
+ {
+  "out": "girl/girl_land_01.ogg",
+  "kind": "sfx",
+  "desc": "Atterrissage sur brindilles/sol",
+  "src": "fs:364690"
+ },
+ {
+  "out": "girl/girl_land_02.ogg",
+  "kind": "sfx",
+  "desc": "Atterrissage sur herbe",
+  "src": "fs:172960"
+ },
+ {
+  "out": "girl/girl_land_03.ogg",
+  "kind": "sfx",
+  "desc": "Atterrissage sur gravier",
+  "src": "fs:132901"
+ },
+ {
+  "out": "girl/girl_land_04.ogg",
+  "kind": "sfx",
+  "desc": "Atterrissage lourd et sourd",
+  "src": "kenney:impact-sounds/Audio/impactSoft_heavy_000.ogg"
+ },
+ {
+  "out": "girl/girl_breath_01.ogg",
+  "kind": "sfx",
+  "desc": "Fille : halètement, souffle court",
+  "src": "fs:235586"
+ },
+ {
+  "out": "girl/girl_breath_02.ogg",
+  "kind": "sfx",
+  "desc": "Enfant : respiration effrayée, essoufflée",
+  "src": "fs:260186",
+  "start": 1.0,
+  "end": 12.8
+ },
+ {
+  "out": "girl/girl_push_crate_01.ogg",
+  "kind": "sfx",
+  "desc": "Caisse en bois traînée au sol",
+  "src": "fs:721414"
+ },
+ {
+  "out": "girl/girl_push_crate_02.ogg",
+  "kind": "sfx",
+  "desc": "Objet lourd traîné sur béton (entrepôt)",
+  "src": "fs:871017"
+ },
+ {
+  "out": "girl/girl_push_crate_03.ogg",
+  "kind": "sfx",
+  "desc": "Déplacer un objet lourd",
+  "src": "fs:51158",
+  "event": 1
+ },
+ {
+  "out": "girl/girl_push_crate_04.ogg",
+  "kind": "sfx",
+  "desc": "Déplacer un objet lourd",
+  "src": "fs:51158",
+  "event": 2
+ },
+ {
+  "out": "tango/tango_bark_01.ogg",
+  "kind": "sfx",
+  "desc": "Aboiement d'alerte de petit chien",
+  "src": "fs:163459"
+ },
+ {
+  "out": "tango/tango_bark_02.ogg",
+  "kind": "sfx",
+  "desc": "Aboiement unique, petit chien (terrier croisé)",
+  "src": "fs:630648"
+ },
+ {
+  "out": "tango/tango_bark_03.ogg",
+  "kind": "sfx",
+  "desc": "Aboiement de chihuahua, proche",
+  "src": "fs:842355",
+  "event": 1
+ },
+ {
+  "out": "tango/tango_bark_04.ogg",
+  "kind": "sfx",
+  "desc": "Aboiement de chihuahua, proche",
+  "src": "fs:842355",
+  "event": 3
+ },
+ {
+  "out": "tango/tango_yelp_01.ogg",
+  "kind": "sfx",
+  "desc": "Jappement aigu, petit chien qui pleure",
+  "src": "fs:735365"
+ },
+ {
+  "out": "tango/tango_yelp_02.ogg",
+  "kind": "sfx",
+  "desc": "Aboiement-jappement de petit chien",
+  "src": "fs:452180"
+ },
+ {
+  "out": "tango/tango_yelp_03.ogg",
+  "kind": "sfx",
+  "desc": "Jappements désespérés de petit chien",
+  "src": "fs:420197",
+  "event": 3
+ },
+ {
+  "out": "tango/tango_whine_01.ogg",
+  "kind": "sfx",
+  "desc": "Gémissement de petit chien qui réclame",
+  "src": "fs:455745",
+  "event": 1
+ },
+ {
+  "out": "tango/tango_whine_02.ogg",
+  "kind": "sfx",
+  "desc": "Gémissement de chiot chihuahua",
+  "src": "fs:350593"
+ },
+ {
+  "out": "tango/tango_whine_03.ogg",
+  "kind": "sfx",
+  "desc": "Gémissement de chien",
+  "src": "fs:118970",
+  "event": 1
+ },
+ {
+  "out": "tango/tango_pant_01.ogg",
+  "kind": "loop",
+  "desc": "Halètement de chien (boucle)",
+  "src": "fs:724909",
+  "xfade": 0.5
+ },
+ {
+  "out": "tango/tango_pant_02.ogg",
+  "kind": "sfx",
+  "desc": "Halètement de chien après une course",
+  "src": "fs:841349"
+ },
+ {
+  "out": "tango/tango_pant_03.ogg",
+  "kind": "sfx",
+  "desc": "Halètement de chien, court",
+  "src": "fs:827433"
+ },
+ {
+  "out": "tango/tango_paws_run_01.ogg",
+  "kind": "sfx",
+  "desc": "Griffes qui dérapent sur béton, courte course",
+  "src": "fs:208654",
+  "event": 1
+ },
+ {
+  "out": "tango/tango_paws_run_02.ogg",
+  "kind": "sfx",
+  "desc": "Chien qui court sur parquet",
+  "src": "fs:461524"
+ },
+ {
+  "out": "tango/tango_paws_run_03.ogg",
+  "kind": "sfx",
+  "desc": "Chien qui court sur carrelage (griffes)",
+  "src": "fs:754316"
+ },
+ {
+  "out": "tango/tango_paws_run_04.ogg",
+  "kind": "sfx",
+  "desc": "Griffes de chiot sur parquet stratifié",
+  "src": "fs:386063",
+  "start": 0.5,
+  "end": 4.5,
+  "fade_out": 0.3
+ },
+ {
+  "out": "tango/tango_collar_bell_01.ogg",
+  "kind": "sfx",
+  "desc": "Clochette de collier secouée",
+  "src": "fs:874633",
+  "event": 1
+ },
+ {
+  "out": "tango/tango_collar_bell_02.ogg",
+  "kind": "sfx",
+  "desc": "Clochette de collier secouée",
+  "src": "fs:874633",
+  "event": 4
+ },
+ {
+  "out": "tango/tango_collar_bell_03.ogg",
+  "kind": "sfx",
+  "desc": "Clochette de collier secouée",
+  "src": "fs:874633",
+  "event": 7
+ },
+ {
+  "out": "enemies/enemy_boots_gravel_01.ogg",
+  "kind": "sfx",
+  "desc": "Grosse botte sur gravier",
+  "src": "fs:452629",
+  "event": 2
+ },
+ {
+  "out": "enemies/enemy_boots_gravel_02.ogg",
+  "kind": "sfx",
+  "desc": "Grosse botte sur gravier",
+  "src": "fs:452629",
+  "event": 5
+ },
+ {
+  "out": "enemies/enemy_boots_gravel_03.ogg",
+  "kind": "sfx",
+  "desc": "Grosse botte sur gravier",
+  "src": "fs:452629",
+  "event": 11
+ },
+ {
+  "out": "enemies/enemy_boots_stone_01.ogg",
+  "kind": "sfx",
+  "desc": "Chaussure de marche lourde sur pierre/béton",
+  "src": "fs:521590",
+  "event": 1
+ },
+ {
+  "out": "enemies/enemy_boots_stone_02.ogg",
+  "kind": "sfx",
+  "desc": "Chaussure de marche lourde sur pierre/béton",
+  "src": "fs:521590",
+  "event": 3
+ },
+ {
+  "out": "enemies/enemy_boots_stone_03.ogg",
+  "kind": "sfx",
+  "desc": "Chaussure de marche lourde sur pierre/béton",
+  "src": "fs:521590",
+  "event": 4
+ },
+ {
+  "out": "enemies/enemy_radio_static_01.ogg",
+  "kind": "sfx",
+  "desc": "Talkie-walkie : rafale de grésillement",
+  "src": "fs:154654",
+  "start": 0,
+  "end": 2.7,
+  "fade_out": 0.1
+ },
+ {
+  "out": "enemies/enemy_radio_static_02.ogg",
+  "kind": "sfx",
+  "desc": "Talkie-walkie : grésillement pendant une transmission",
+  "src": "fs:701330"
+ },
+ {
+  "out": "enemies/enemy_radio_static_03.ogg",
+  "kind": "sfx",
+  "desc": "Talkie-walkie : grésillements intermittents",
+  "src": "fs:154654",
+  "start": 8.6,
+  "end": 11.9,
+  "fade_out": 0.1
+ },
+ {
+  "out": "enemies/enemy_radio_squelch_01.ogg",
+  "kind": "sfx",
+  "desc": "Talkie-walkie : fin de transmission (squelch)",
+  "src": "fs:524205"
+ },
+ {
+  "out": "enemies/enemy_radio_squelch_02.ogg",
+  "kind": "sfx",
+  "desc": "Talkie-walkie : relâchement du bouton",
+  "src": "fs:760245"
+ },
+ {
+  "out": "enemies/enemy_radio_squelch_03.ogg",
+  "kind": "sfx",
+  "desc": "Talkie-walkie : bip « roger » + coupure",
+  "src": "fs:321906"
+ },
+ {
+  "out": "enemies/enemy_bigdog_bark_01.ogg",
+  "kind": "sfx",
+  "desc": "Gros chien (saint-bernard) : aboiement",
+  "src": "fs:784914",
+  "event": 2
+ },
+ {
+  "out": "enemies/enemy_bigdog_bark_02.ogg",
+  "kind": "sfx",
+  "desc": "Gros chien (saint-bernard) : aboiement",
+  "src": "fs:784914",
+  "event": 5
+ },
+ {
+  "out": "enemies/enemy_bigdog_bark_03.ogg",
+  "kind": "sfx",
+  "desc": "Chien agressif : aboiement furieux",
+  "src": "fs:332176",
+  "event": 1
+ },
+ {
+  "out": "enemies/enemy_bigdog_bark_04.ogg",
+  "kind": "sfx",
+  "desc": "Chien agressif : aboiement",
+  "src": "fs:332173",
+  "event": 4
+ },
+ {
+  "out": "enemies/enemy_bigdog_growl_01.ogg",
+  "kind": "sfx",
+  "desc": "Chien : aboiement et grognement",
+  "src": "fs:625501"
+ },
+ {
+  "out": "enemies/enemy_bigdog_angry_01.ogg",
+  "kind": "sfx",
+  "desc": "Chien très agressif : grognements et aboiements en continu",
+  "src": "fs:439535",
+  "start": 0,
+  "end": 13.3,
+  "fade_out": 0.3
+ },
+ {
+  "out": "enemies/enemy_chain_01.ogg",
+  "kind": "sfx",
+  "desc": "Cliquetis de chaîne",
+  "src": "fs:387240",
+  "event": 4
+ },
+ {
+  "out": "enemies/enemy_chain_02.ogg",
+  "kind": "sfx",
+  "desc": "Cliquetis de chaîne",
+  "src": "fs:387240",
+  "event": 9
+ },
+ {
+  "out": "enemies/enemy_chain_03.ogg",
+  "kind": "sfx",
+  "desc": "Chaîne secouée dans les mains",
+  "src": "fs:593458"
+ },
+ {
+  "out": "enemies/enemy_cage_rattle_01.ogg",
+  "kind": "sfx",
+  "desc": "Cage métallique secouée",
+  "src": "fs:768294",
+  "event": 2
+ },
+ {
+  "out": "enemies/enemy_cage_rattle_02.ogg",
+  "kind": "sfx",
+  "desc": "Cage d'animal qui cliquette",
+  "src": "fs:669705",
+  "event": 1
+ },
+ {
+  "out": "enemies/enemy_cage_hit_01.ogg",
+  "kind": "sfx",
+  "desc": "Coup sur une cage",
+  "src": "fs:458963",
+  "event": 2
+ },
+ {
+  "out": "enemies/enemy_cage_hit_02.ogg",
+  "kind": "sfx",
+  "desc": "Coup sur une cage",
+  "src": "fs:458963",
+  "event": 3
+ },
+ {
+  "out": "enemies/enemy_cage_latch_01.ogg",
+  "kind": "sfx",
+  "desc": "Loquet métallique (porte de cage)",
+  "src": "kenney:rpg-audio/Audio/metalLatch.ogg"
+ },
+ {
+  "out": "vehicle/vehicle_van_idle_01.ogg",
+  "kind": "loop",
+  "desc": "Camionnette diesel au ralenti, proche (boucle)",
+  "src": "fs:637516",
+  "start": 10,
+  "end": 47
+ },
+ {
+  "out": "vehicle/vehicle_van_idle_02.ogg",
+  "kind": "loop",
+  "desc": "Camionnette diesel au ralenti, à côté (boucle)",
+  "src": "fs:453995",
+  "start": 5,
+  "end": 37
+ },
+ {
+  "out": "vehicle/vehicle_van_idle_03.ogg",
+  "kind": "loop",
+  "desc": "Ford Transit au ralenti (boucle)",
+  "src": "fs:842194",
+  "start": 8,
+  "end": 29
+ },
+ {
+  "out": "vehicle/vehicle_van_start_01.ogg",
+  "kind": "sfx",
+  "desc": "Ford Transit : portière, démarrage",
+  "src": "fs:842194",
+  "start": 0,
+  "end": 8,
+  "fade_out": 1.0
+ },
+ {
+  "out": "vehicle/vehicle_van_accel_01.ogg",
+  "kind": "sfx",
+  "desc": "Camion : démarrage et départ",
+  "src": "fs:637197",
+  "start": 0,
+  "end": 16,
+  "fade_out": 2.0
+ },
+ {
+  "out": "vehicle/vehicle_van_accel_02.ogg",
+  "kind": "sfx",
+  "desc": "Véhicule qui accélère depuis l'arrêt",
+  "src": "fs:369048"
+ },
+ {
+  "out": "vehicle/vehicle_van_accel_03.ogg",
+  "kind": "sfx",
+  "desc": "Moteur diesel fatigué au ralenti puis départ",
+  "src": "fs:875299"
+ },
+ {
+  "out": "vehicle/vehicle_van_pass_01.ogg",
+  "kind": "sfx",
+  "desc": "Petit camion qui passe",
+  "src": "fs:442528"
+ },
+ {
+  "out": "vehicle/vehicle_van_pass_02.ogg",
+  "kind": "sfx",
+  "desc": "Vieux camion qui passe",
+  "src": "fs:583278"
+ },
+ {
+  "out": "vehicle/vehicle_van_pass_03.ogg",
+  "kind": "sfx",
+  "desc": "Voiture qui passe sur route mouillée",
+  "src": "fs:462862"
+ },
+ {
+  "out": "vehicle/vehicle_door_slide_close_01.ogg",
+  "kind": "sfx",
+  "desc": "Ford Transit : porte latérale coulissante qui claque",
+  "src": "fs:819037"
+ },
+ {
+  "out": "vehicle/vehicle_door_slide_open_01.ogg",
+  "kind": "sfx",
+  "desc": "Ford Transit : ouverture porte latérale",
+  "src": "fs:819036"
+ },
+ {
+  "out": "vehicle/vehicle_door_slam_01.ogg",
+  "kind": "sfx",
+  "desc": "Portière qui claque",
+  "src": "fs:424031"
+ },
+ {
+  "out": "vehicle/vehicle_door_slam_02.ogg",
+  "kind": "sfx",
+  "desc": "Portière qui claque, sourd",
+  "src": "fs:778421"
+ },
+ {
+  "out": "vehicle/vehicle_door_slam_03.ogg",
+  "kind": "sfx",
+  "desc": "Portière qui claque, de l'autre côté de la rue",
+  "src": "fs:832395"
+ },
+ {
+  "out": "vehicle/vehicle_brake_01.ogg",
+  "kind": "sfx",
+  "desc": "Camionnette : freinage et dérapage sur gravier",
+  "src": "fs:637161"
+ },
+ {
+  "out": "vehicle/vehicle_brake_02.ogg",
+  "kind": "sfx",
+  "desc": "Décélération jusqu'à l'arrêt",
+  "src": "fs:369052"
+ },
+ {
+  "out": "vehicle/vehicle_brake_03.ogg",
+  "kind": "sfx",
+  "desc": "Freins qui crissent à basse vitesse",
+  "src": "fs:839068"
+ },
+ {
+  "out": "objects/object_streetlight_buzz_01.ogg",
+  "kind": "loop",
+  "desc": "Ampoule extérieure qui bourdonne (boucle)",
+  "src": "fs:553075",
+  "start": 0,
+  "end": 20
+ },
+ {
+  "out": "objects/object_streetlight_buzz_02.ogg",
+  "kind": "loop",
+  "desc": "Néon qui grésille et clignote (boucle)",
+  "src": "fs:202612",
+  "start": 0.5,
+  "end": 30
+ },
+ {
+  "out": "objects/object_streetlight_flicker_01.ogg",
+  "kind": "sfx",
+  "desc": "Néon défectueux : starter qui claque puis bourdonnement",
+  "src": "fs:125064",
+  "start": 0,
+  "end": 10,
+  "fade_out": 1.0
+ },
+ {
+  "out": "objects/object_breaker_01.ogg",
+  "kind": "sfx",
+  "desc": "Gros disjoncteur industriel",
+  "src": "fs:131599"
+ },
+ {
+  "out": "objects/object_breaker_02.ogg",
+  "kind": "sfx",
+  "desc": "Disjoncteur unipolaire",
+  "src": "fs:130152"
+ },
+ {
+  "out": "objects/object_breaker_03.ogg",
+  "kind": "sfx",
+  "desc": "Disjoncteur bipolaire",
+  "src": "fs:130154"
+ },
+ {
+  "out": "objects/object_alarm_siren_01.ogg",
+  "kind": "loop",
+  "desc": "Alarme industrielle d'évacuation (boucle, 10 cycles)",
+  "src": "fs:520200",
+  "start": 1.43,
+  "end": 15.337,
+  "xfade": 0.05
+ },
+ {
+  "out": "objects/object_alarm_siren_02.ogg",
+  "kind": "sfx",
+  "desc": "Sirène qui monte, tient et redescend",
+  "src": "fs:438696"
+ },
+ {
+  "out": "objects/object_alarm_buzzer_01.ogg",
+  "kind": "sfx",
+  "desc": "Klaxon d'avertissement de pont roulant",
+  "src": "fs:832414"
+ },
+ {
+  "out": "objects/object_gate_01.ogg",
+  "kind": "sfx",
+  "desc": "Grille métallique qui s'ouvre",
+  "src": "fs:682776",
+  "event": 1
+ },
+ {
+  "out": "objects/object_gate_02.ogg",
+  "kind": "sfx",
+  "desc": "Grand portail métallique rouillé : grincement, cliquetis",
+  "src": "fs:637583"
+ },
+ {
+  "out": "objects/object_gate_03.ogg",
+  "kind": "sfx",
+  "desc": "Portail en fer qui se ferme",
+  "src": "fs:274767",
+  "start": 9.2,
+  "end": 11.7
+ },
+ {
+  "out": "objects/object_fence_rattle_01.ogg",
+  "kind": "sfx",
+  "desc": "Grillage secoué",
+  "src": "fs:189220",
+  "event": 5
+ },
+ {
+  "out": "objects/object_metal_creak_01.ogg",
+  "kind": "sfx",
+  "desc": "Long grincement métallique (tôle)",
+  "src": "fs:238289"
+ },
+ {
+  "out": "objects/object_metal_creak_02.ogg",
+  "kind": "sfx",
+  "desc": "Grincement de métal",
+  "src": "fs:119468"
+ },
+ {
+  "out": "objects/object_metal_creak_03.ogg",
+  "kind": "sfx",
+  "desc": "Long grincement de métal",
+  "src": "fs:878048"
+ },
+ {
+  "out": "objects/object_lift_run_01.ogg",
+  "kind": "loop",
+  "desc": "Vieux monte-charge en marche (boucle)",
+  "src": "fs:203392",
+  "start": 6,
+  "end": 30
+ },
+ {
+  "out": "objects/object_lift_run_02.ogg",
+  "kind": "loop",
+  "desc": "Monte-charge rouillé qui descend (boucle)",
+  "src": "fs:467284",
+  "start": 5,
+  "end": 27
+ },
+ {
+  "out": "objects/object_lift_full_01.ogg",
+  "kind": "sfx",
+  "desc": "Vieux monte-charge : portes, trajet, arrêt",
+  "src": "fs:186731"
+ },
+ {
+  "out": "objects/object_bridge_creak_01.ogg",
+  "kind": "sfx",
+  "desc": "Bois qui craque",
+  "src": "fs:456814"
+ },
+ {
+  "out": "objects/object_bridge_creak_02.ogg",
+  "kind": "sfx",
+  "desc": "Planche qui craque sous le pas",
+  "src": "fs:506665"
+ },
+ {
+  "out": "objects/object_bridge_creak_03.ogg",
+  "kind": "sfx",
+  "desc": "Passerelle qui craque",
+  "src": "fs:828794",
+  "start": 0.3,
+  "end": 2.8,
+  "fade_out": 0.2
+ },
+ {
+  "out": "objects/object_bridge_creak_04.ogg",
+  "kind": "sfx",
+  "desc": "Bois qui craque",
+  "src": "kenney:rpg-audio/Audio/creak1.ogg"
+ },
+ {
+  "out": "objects/object_bridge_collapse_01.ogg",
+  "kind": "sfx",
+  "desc": "Effondrement d'une structure en bois",
+  "src": "fs:487142"
+ },
+ {
+  "out": "objects/object_bridge_collapse_02.ogg",
+  "kind": "sfx",
+  "desc": "Branches/bois qui s'effondrent",
+  "src": "fs:794522"
+ },
+ {
+  "out": "objects/object_bridge_collapse_03.ogg",
+  "kind": "sfx",
+  "desc": "Cadre en bois brisé et écrasé",
+  "src": "fs:825800"
+ },
+ {
+  "out": "objects/object_splash_01.ogg",
+  "kind": "sfx",
+  "desc": "Plouf : pierre qui tombe dans l'eau",
+  "src": "fs:9508"
+ },
+ {
+  "out": "objects/object_splash_02.ogg",
+  "kind": "sfx",
+  "desc": "Plouf : quelque chose de gros tombe à l'eau",
+  "src": "fs:536740"
+ },
+ {
+  "out": "objects/object_splash_03.ogg",
+  "kind": "sfx",
+  "desc": "Plouf : corps qui tombe dans l'eau",
+  "src": "fs:482953"
+ },
+ {
+  "out": "objects/object_stream_01.ogg",
+  "kind": "loop",
+  "desc": "Petit ruisseau, éclaboussures détaillées (boucle)",
+  "src": "fs:454155",
+  "start": 5,
+  "end": 37
+ },
+ {
+  "out": "objects/object_stream_02.ogg",
+  "kind": "loop",
+  "desc": "Ruisseau qui gargouille (boucle)",
+  "src": "fs:639128",
+  "start": 5,
+  "end": 37
+ },
+ {
+  "out": "objects/object_stream_03.ogg",
+  "kind": "loop",
+  "desc": "Ruisseau qui coule (boucle)",
+  "src": "fs:593183",
+  "start": 20,
+  "end": 52
+ },
+ {
+  "out": "stingers/stinger_tension_01.ogg",
+  "kind": "stinger",
+  "desc": "Tension montante : riser",
+  "src": "fs:840719"
+ },
+ {
+  "out": "stingers/stinger_tension_02.ogg",
+  "kind": "stinger",
+  "desc": "Tension montante : crescendo sombre",
+  "src": "fs:578577"
+ },
+ {
+  "out": "stingers/stinger_tension_03.ogg",
+  "kind": "stinger",
+  "desc": "Tension montante : texture oppressante",
+  "src": "fs:844804",
+  "start": 0,
+  "end": 8,
+  "fade_out": 1.5
+ },
+ {
+  "out": "stingers/stinger_tension_04.ogg",
+  "kind": "stinger",
+  "desc": "Tension : cordes inquiétantes",
+  "src": "fs:196002",
+  "start": 0,
+  "end": 8,
+  "fade_out": 1.5
+ },
+ {
+  "out": "stingers/stinger_discovery_01.ogg",
+  "kind": "stinger",
+  "desc": "Frisson de découverte : cordes pincées",
+  "src": "fs:725225"
+ },
+ {
+  "out": "stingers/stinger_discovery_02.ogg",
+  "kind": "stinger",
+  "desc": "Frisson de découverte : sting étrange et doux",
+  "src": "fs:578370"
+ },
+ {
+  "out": "stingers/stinger_discovery_03.ogg",
+  "kind": "stinger",
+  "desc": "Frisson de découverte : impact sombre réverbéré",
+  "src": "fs:701308"
+ },
+ {
+  "out": "stingers/stinger_relief_01.ogg",
+  "kind": "stinger",
+  "desc": "Soulagement : long soupir",
+  "src": "fs:724232"
+ },
+ {
+  "out": "stingers/stinger_relief_02.ogg",
+  "kind": "stinger",
+  "desc": "Soulagement : sting doux au vibraphone",
+  "src": "fs:578406"
+ }
+]
