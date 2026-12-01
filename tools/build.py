@@ -129,8 +129,9 @@ def limit_to(src, dst, gain, lim_db, loop):
 
 
 def provenance(e):
-    """Sources and extraction settings of an entry, stored in the Ogg so the docs can be checked against the audio."""
-    return json.dumps(layers_of(e), sort_keys=True, separators=(",", ":"))
+    """Every processing setting of an entry (sources, segment, type, overrides), stored in the Ogg so the docs can be checked against the audio."""
+    return json.dumps({k: v for k, v in e.items() if k != "desc"}, sort_keys=True, separators=(",", ":"),
+                      ensure_ascii=False)
 
 
 def stored_provenance(path):
