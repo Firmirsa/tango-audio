@@ -128,6 +128,19 @@ def limit_to(src, dst, gain, lim_db, loop):
     run(["ffmpeg", "-y", "-v", "error", "-i", src, "-filter_complex", fc, "-map", "[o]", "-c:a", "pcm_f32le", dst])
 
 
+def provenance(e):
+    """Sources and extraction settings of an entry, stored in the Ogg so the docs can be checked against the audio."""
+    return json.dumps(layers_of(e), sort_keys=True, separators=(",", ":"))
+
+
+def stored_provenance(path):
+    out = run(["ffprobe", "-v", "error", "-show_entries", "stream_tags=comment:format_tags=comment",
+               "-of", "json", path]).stdout
+    j = json.loads(out)
+    tags = [t.get("tags", {}) for t in j.get("streams", [])] + [j.get("format", {}).get("tags", {})]
+    return next((v for t in tags for k, v in t.items() if k.lower() == "comment"), None)
+
+
 def build_entry(e, tmp):
     k = KINDS[e["kind"]]
     out = os.path.join(AUDIO, e["out"])
@@ -206,7 +219,7 @@ def build_entry(e, tmp):
             s2 = s4
 
     run(["ffmpeg", "-y", "-v", "error", "-i", s2, "-ar", str(SR), "-ac", str(k["ch"]), "-c:a", "libvorbis",
-         "-q:a", "6", "-map_metadata", "-1", out])
+         "-q:a", "6", "-map_metadata", "-1", "-metadata", f"comment={provenance(e)}", out])
     return out
 
 
@@ -224,6 +237,9 @@ def gen_docs(entries):
         path = os.path.join(AUDIO, e["out"])
         if not os.path.exists(path):
             continue
+        if stored_provenance(path) != provenance(e):
+            sys.exit(f"{e['out']} was not built from its current manifest entry - rebuild it: "
+                     f"python3 tools/build.py --only {os.path.basename(e['out'])}")
         metas = [resolve(L["src"])[1] for L in layers_of(e)]
         d = duration(path)
         lu, _ = loudness(path)
