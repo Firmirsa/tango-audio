@@ -40,18 +40,18 @@ Nommage : `categorie_nom_variante.ogg` (préfixes `amb_`, `girl_`, `tango_`, `en
 
 | Fichier | Durée | LUFS | Description | Source |
 |---|---|---|---|---|
-| `amb_park_01.ogg` | 1 min 10.0 s (boucle) | -16.5 | Parc au crépuscule : vent léger dans les roseaux et feuillages, oiseaux | [TRP – « Wind light rustling leaves plants birds bright Tommy Thompson 24-96 180618.wav »](https://freesound.org/people/TRP/sounds/573208/) |
-| `amb_park_02.ogg` | 1 min 30.0 s (boucle) | -16.2 | Parc : vent dans les arbres, feuilles mortes, oiseaux épars | [Pjkasinski3 – « Park 09:11 Wind through trees..mp3 »](https://freesound.org/people/Pjkasinski3/sounds/171698/) |
-| `amb_park_03.ogg` | 1 min 30.0 s (boucle) | -16.3 | Parc en soirée de printemps, oiseaux, ambiance ouverte | [Colonnades – « Spring Evening Park Ambience »](https://freesound.org/people/Colonnades/sounds/805344/) |
+| `amb_park_01.ogg` | 1 min 10.0 s (boucle) | -16.1 | Parc au crépuscule : vent léger dans les roseaux et feuillages, oiseaux | [TRP – « Wind light rustling leaves plants birds bright Tommy Thompson 24-96 180618.wav »](https://freesound.org/people/TRP/sounds/573208/) |
+| `amb_park_02.ogg` | 1 min 30.0 s (boucle) | -15.9 | Parc : vent dans les arbres, feuilles mortes, oiseaux épars | [Pjkasinski3 – « Park 09:11 Wind through trees..mp3 »](https://freesound.org/people/Pjkasinski3/sounds/171698/) |
+| `amb_park_03.ogg` | 1 min 30.0 s (boucle) | -15.9 | Parc en soirée de printemps, oiseaux, ambiance ouverte | [Colonnades – « Spring Evening Park Ambience »](https://freesound.org/people/Colonnades/sounds/805344/) |
 | `amb_street_01.ogg` | 1 min 14.0 s (boucle) | -16.2 | Banlieue la nuit : autoroute lointaine, bourdonnement urbain | [memuse – « california night time suburb ambience distant traffic.wav »](https://freesound.org/people/memuse/sounds/333086/) |
 | `amb_street_02.ogg` | 1 min 20.0 s (boucle) | -16.1 | Nuit d'été en ville : climatiseurs, rares voitures au loin | [Artem_Zaitsev – « Summer Night Ambience – Heat, AC Units, Sparse Traffic »](https://freesound.org/people/Artem_Zaitsev/sounds/835896/) |
 | `amb_street_03.ogg` | 1 min 30.0 s (boucle) | -16.0 | Ville calme la nuit : bourdonnement lointain du trafic | [softwalls – « XY_City hum_Night_River_ambience.wav »](https://freesound.org/people/softwalls/sounds/385104/) |
-| `amb_rain_01.ogg` | 1 min 29.0 s (boucle) | -16.4 | Pluie légère en campagne, sans autre bruit | [jmbphilmes – « Rain light 2 (rural) »](https://freesound.org/people/jmbphilmes/sounds/200273/) |
-| `amb_rain_02.ogg` | 1 min 20.0 s (boucle) | -16.4 | Pluie légère | [morsine – « Light rain »](https://freesound.org/people/morsine/sounds/607070/) |
-| `amb_rain_03.ogg` | 1 min 30.0 s (boucle) | -16.5 | Pluie légère dans une cour d'immeuble (urbain) | [conleec – « AMB_M_City_Rain_Light.wav »](https://freesound.org/people/conleec/sounds/171980/) |
+| `amb_rain_01.ogg` | 1 min 29.0 s (boucle) | -16.2 | Pluie légère en campagne, sans autre bruit | [jmbphilmes – « Rain light 2 (rural) »](https://freesound.org/people/jmbphilmes/sounds/200273/) |
+| `amb_rain_02.ogg` | 1 min 20.0 s (boucle) | -16.1 | Pluie légère | [morsine – « Light rain »](https://freesound.org/people/morsine/sounds/607070/) |
+| `amb_rain_03.ogg` | 1 min 30.0 s (boucle) | -16.0 | Pluie légère dans une cour d'immeuble (urbain) | [conleec – « AMB_M_City_Rain_Light.wav »](https://freesound.org/people/conleec/sounds/171980/) |
 | `amb_forest_night_01.ogg` | 1 min 12.0 s (boucle) | -16.2 | Forêt la nuit : grillons, insectes | [Dokuta_Gerovv – « amb_forest_night.wav »](https://freesound.org/people/Dokuta_Gerovv/sounds/662095/) |
-| `amb_forest_night_02.ogg` | 1 min 30.0 s (boucle) | -16.8 | Nuit venteuse : rafales dans de grands arbres | [170129 – « strong windy night.wav »](https://freesound.org/people/170129/sounds/408266/) |
-| `amb_forest_night_03.ogg` | 1 min 16.0 s (boucle) | -16.3 | Brise nocturne en forêt, grillons | [roisin.gleeson – « Night_Breeze_Crickets_Kuipto_Forrest_adelaide_Australia_ambience 01.wav »](https://freesound.org/people/roisin.gleeson/sounds/699141/) |
+| `amb_forest_night_02.ogg` | 1 min 30.0 s (boucle) | -16.3 | Nuit venteuse : rafales dans de grands arbres | [170129 – « strong windy night.wav »](https://freesound.org/people/170129/sounds/408266/) |
+| `amb_forest_night_03.ogg` | 1 min 16.0 s (boucle) | -15.9 | Brise nocturne en forêt, grillons | [roisin.gleeson – « Night_Breeze_Crickets_Kuipto_Forrest_adelaide_Australia_ambience 01.wav »](https://freesound.org/people/roisin.gleeson/sounds/699141/) |
 | `amb_hangar_01.ogg` | 1 min 30.0 s (boucle) | -16.3 | Hangar abandonné : souffle, tôle qui grince | [Kostrava – « abandoned warehouse »](https://freesound.org/people/Kostrava/sounds/240895/) |
 | `amb_hangar_02.ogg` | 1 min 15.0 s (boucle) | -16.0 | Hangar : ventilation d'entrepôt + néons qui bourdonnent (mixage) | [leonelmail – « Roomtone Warehouse Fans Vents Large »](https://freesound.org/people/leonelmail/sounds/427861/) + [kyles – « neon tube fluorescent light hum cu2.flac »](https://freesound.org/people/kyles/sounds/454098/) |
 | `amb_hangar_03.ogg` | 1 min 15.0 s (boucle) | -16.0 | Hangar : vent dans un entrepôt + néons (mixage) | [matth3wc04 – « Warehouse Ambience (Wind and such).mp3 »](https://freesound.org/people/matth3wc04/sounds/690009/) + [kyles – « neon tube fluorescent light hum cu2.flac »](https://freesound.org/people/kyles/sounds/454098/) |
@@ -77,15 +77,15 @@ Nommage : `categorie_nom_variante.ogg` (préfixes `amb_`, `girl_`, `tango_`, `en
 | `girl_step_wood_05.ogg` | 0.2 s | -24.8 | Pas sur bois | [Kenney (kenney.nl) – « footstep_wood_004.ogg (pack « impact-sounds ») »](https://kenney.nl/assets/impact-sounds) |
 | `girl_step_gravel_01.ogg` | 0.2 s | -24.9 | Pas sur gravier | [serøutōnin--deprivəd – « Isolated footstep sounds on gravel // Walking on rough gravel road // 18 takes »](https://freesound.org/people/ser%C3%B8ut%C5%8Dnin--depriv%C9%99d/sounds/854495/) |
 | `girl_step_gravel_02.ogg` | 0.2 s | -27.6 | Pas sur gravier | [serøutōnin--deprivəd – « Isolated footstep sounds on gravel // Walking on rough gravel road // 18 takes »](https://freesound.org/people/ser%C3%B8ut%C5%8Dnin--depriv%C9%99d/sounds/854495/) |
-| `girl_step_gravel_03.ogg` | 0.5 s | -25.7 | Pas sur gravier | [serøutōnin--deprivəd – « Isolated footstep sounds on gravel // Walking on rough gravel road // 18 takes »](https://freesound.org/people/ser%C3%B8ut%C5%8Dnin--depriv%C9%99d/sounds/854495/) |
-| `girl_step_gravel_04.ogg` | 0.7 s | -27.3 | Pas sur gravier | [serøutōnin--deprivəd – « Isolated footstep sounds on gravel // Walking on rough gravel road // 18 takes »](https://freesound.org/people/ser%C3%B8ut%C5%8Dnin--depriv%C9%99d/sounds/854495/) |
+| `girl_step_gravel_03.ogg` | 0.3 s | -25.8 | Pas sur gravier | [serøutōnin--deprivəd – « Isolated footstep sounds on gravel // Walking on rough gravel road // 18 takes »](https://freesound.org/people/ser%C3%B8ut%C5%8Dnin--depriv%C9%99d/sounds/854495/) |
+| `girl_step_gravel_04.ogg` | 0.5 s | -27.3 | Pas sur gravier | [serøutōnin--deprivəd – « Isolated footstep sounds on gravel // Walking on rough gravel road // 18 takes »](https://freesound.org/people/ser%C3%B8ut%C5%8Dnin--depriv%C9%99d/sounds/854495/) |
 | `girl_step_metal_01.ogg` | 3.6 s | -22.9 | Pas sur sol métallique (résonant) | [nate_asdfg – « Footsteps on Metal Floor »](https://freesound.org/people/nate_asdfg/sounds/463811/) |
-| `girl_step_metal_02.ogg` | 0.1 s | -24.2 | Pas sur structure métallique | [IENBA – « Footsteps On Metal »](https://freesound.org/people/IENBA/sounds/834029/) |
+| `girl_step_metal_02.ogg` | 0.1 s | -24.1 | Pas sur structure métallique | [IENBA – « Footsteps On Metal »](https://freesound.org/people/IENBA/sounds/834029/) |
 | `girl_step_metal_03.ogg` | 0.2 s | -25.6 | Pas sur structure métallique | [IENBA – « Footsteps On Metal »](https://freesound.org/people/IENBA/sounds/834029/) |
 | `girl_step_metal_04.ogg` | 0.4 s | -25.0 | Pas sur escalier métallique | [IENBA – « Footsteps on Metal »](https://freesound.org/people/IENBA/sounds/698697/) |
 | `girl_step_puddle_01.ogg` | 0.6 s | -26.1 | Pas dans une flaque | [patchytherat – « puddle footsteps.wav »](https://freesound.org/people/patchytherat/sounds/531566/) |
 | `girl_step_puddle_02.ogg` | 0.7 s | -32.4 | Pas dans une flaque | [patchytherat – « puddle footsteps.wav »](https://freesound.org/people/patchytherat/sounds/531566/) |
-| `girl_step_puddle_03.ogg` | 0.5 s | -27.4 | Pas dans une flaque | [patchytherat – « puddle footsteps.wav »](https://freesound.org/people/patchytherat/sounds/531566/) |
+| `girl_step_puddle_03.ogg` | 0.5 s | -27.2 | Pas dans une flaque | [patchytherat – « puddle footsteps.wav »](https://freesound.org/people/patchytherat/sounds/531566/) |
 | `girl_step_puddle_04.ogg` | 0.4 s | -24.0 | Pas dans une flaque | [ChristopherJngs – « Splashing Footsteps Shallow Water »](https://freesound.org/people/ChristopherJngs/sounds/861369/) |
 | `girl_jump_01.ogg` | 0.2 s | -20.8 | Impulsion de saut | [IPaddeh – « Jump_Takeoff.wav »](https://freesound.org/people/IPaddeh/sounds/422868/) |
 | `girl_jump_02.ogg` | 0.5 s | -27.3 | Saut : froissement de vêtement | [Kenney (kenney.nl) – « cloth1.ogg (pack « rpg-audio ») »](https://kenney.nl/assets/rpg-audio) |
@@ -111,7 +111,7 @@ Nommage : `categorie_nom_variante.ogg` (préfixes `amb_`, `girl_`, `tango_`, `en
 | `tango_bark_04.ogg` | 0.9 s | -13.5 | Aboiement de chihuahua, proche | [TheKingOfGeeks360 – « Dogs - Chihuahua Barking, Close Perspective »](https://freesound.org/people/TheKingOfGeeks360/sounds/842355/) |
 | `tango_yelp_01.ogg` | 0.6 s | -16.3 | Jappement aigu, petit chien qui pleure | [haulaway – « Small Dog Cry »](https://freesound.org/people/haulaway/sounds/735365/) |
 | `tango_yelp_02.ogg` | 0.7 s | -19.7 | Aboiement-jappement de petit chien | [kyles – « bark yelp dog small int.flac »](https://freesound.org/people/kyles/sounds/452180/) |
-| `tango_yelp_03.ogg` | 1.5 s | -14.0 | Jappements désespérés de petit chien | [14FPanskaBartakova_Tereza – « 06-Little_dog_yelping.wav »](https://freesound.org/people/14FPanskaBartakova_Tereza/sounds/420197/) |
+| `tango_yelp_03.ogg` | 1.5 s | -14.2 | Jappements désespérés de petit chien | [14FPanskaBartakova_Tereza – « 06-Little_dog_yelping.wav »](https://freesound.org/people/14FPanskaBartakova_Tereza/sounds/420197/) |
 | `tango_whine_01.ogg` | 1.8 s | -17.5 | Gémissement de petit chien qui réclame | [kyles – « dog small whine wants attention.flac »](https://freesound.org/people/kyles/sounds/455745/) |
 | `tango_whine_02.ogg` | 0.7 s | -17.0 | Gémissement de chiot chihuahua | [AustinXYZ – « Chihuahua Puppy Whine »](https://freesound.org/people/AustinXYZ/sounds/350593/) |
 | `tango_whine_03.ogg` | 1.1 s | -13.3 | Gémissement de chien | [esperri – « Dog Whine 5.wav »](https://freesound.org/people/esperri/sounds/118970/) |
@@ -123,18 +123,18 @@ Nommage : `categorie_nom_variante.ogg` (préfixes `amb_`, `girl_`, `tango_`, `en
 | `tango_paws_run_03.ogg` | 2.1 s | -31.1 | Chien qui court sur carrelage (griffes) | [KenneysGarage – « dog_running »](https://freesound.org/people/KenneysGarage/sounds/754316/) |
 | `tango_paws_run_04.ogg` | 4.0 s | -16.2 | Griffes de chiot sur parquet stratifié | [Unknown_Audio – « Puppy Claws 2.wav »](https://freesound.org/people/Unknown_Audio/sounds/386063/) |
 | `tango_collar_bell_01.ogg` | 0.3 s | -24.4 | Clochette de collier secouée | [loganzsound – « Cat Collar Bell Shakes Short »](https://freesound.org/people/loganzsound/sounds/874633/) |
-| `tango_collar_bell_02.ogg` | 0.3 s | -24.2 | Clochette de collier secouée | [loganzsound – « Cat Collar Bell Shakes Short »](https://freesound.org/people/loganzsound/sounds/874633/) |
-| `tango_collar_bell_03.ogg` | 0.5 s | -24.7 | Clochette de collier secouée | [loganzsound – « Cat Collar Bell Shakes Short »](https://freesound.org/people/loganzsound/sounds/874633/) |
+| `tango_collar_bell_02.ogg` | 0.3 s | -24.0 | Clochette de collier secouée | [loganzsound – « Cat Collar Bell Shakes Short »](https://freesound.org/people/loganzsound/sounds/874633/) |
+| `tango_collar_bell_03.ogg` | 0.5 s | -24.8 | Clochette de collier secouée | [loganzsound – « Cat Collar Bell Shakes Short »](https://freesound.org/people/loganzsound/sounds/874633/) |
 
 ### `audio/enemies/` — Les trafiquants (mono, -12 LUFS)
 
 | Fichier | Durée | LUFS | Description | Source |
 |---|---|---|---|---|
-| `enemy_boots_gravel_01.ogg` | 0.5 s | -26.8 | Grosse botte sur gravier | [kyles – « footsteps boots heavy gravel ext.wav »](https://freesound.org/people/kyles/sounds/452629/) |
-| `enemy_boots_gravel_02.ogg` | 0.5 s | -25.4 | Grosse botte sur gravier | [kyles – « footsteps boots heavy gravel ext.wav »](https://freesound.org/people/kyles/sounds/452629/) |
-| `enemy_boots_gravel_03.ogg` | 0.6 s | -27.1 | Grosse botte sur gravier | [kyles – « footsteps boots heavy gravel ext.wav »](https://freesound.org/people/kyles/sounds/452629/) |
+| `enemy_boots_gravel_01.ogg` | 0.5 s | -26.7 | Grosse botte sur gravier | [kyles – « footsteps boots heavy gravel ext.wav »](https://freesound.org/people/kyles/sounds/452629/) |
+| `enemy_boots_gravel_02.ogg` | 0.5 s | -25.5 | Grosse botte sur gravier | [kyles – « footsteps boots heavy gravel ext.wav »](https://freesound.org/people/kyles/sounds/452629/) |
+| `enemy_boots_gravel_03.ogg` | 0.5 s | -27.1 | Grosse botte sur gravier | [kyles – « footsteps boots heavy gravel ext.wav »](https://freesound.org/people/kyles/sounds/452629/) |
 | `enemy_boots_stone_01.ogg` | 0.1 s | -25.9 | Chaussure de marche lourde sur pierre/béton | [Fission9 – « Hiking Boot Footsteps on Stone »](https://freesound.org/people/Fission9/sounds/521590/) |
-| `enemy_boots_stone_02.ogg` | 0.3 s | -28.1 | Chaussure de marche lourde sur pierre/béton | [Fission9 – « Hiking Boot Footsteps on Stone »](https://freesound.org/people/Fission9/sounds/521590/) |
+| `enemy_boots_stone_02.ogg` | 0.3 s | -28.2 | Chaussure de marche lourde sur pierre/béton | [Fission9 – « Hiking Boot Footsteps on Stone »](https://freesound.org/people/Fission9/sounds/521590/) |
 | `enemy_boots_stone_03.ogg` | 0.2 s | -29.2 | Chaussure de marche lourde sur pierre/béton | [Fission9 – « Hiking Boot Footsteps on Stone »](https://freesound.org/people/Fission9/sounds/521590/) |
 | `enemy_radio_static_01.ogg` | 2.7 s | -31.1 | Talkie-walkie : rafale de grésillement | [crcavol – « Walkie_Talkie_Static.aif »](https://freesound.org/people/crcavol/sounds/154654/) |
 | `enemy_radio_static_02.ogg` | 3.9 s | -31.7 | Talkie-walkie : grésillement pendant une transmission | [SEF7 – « Walkie Talkie radio static »](https://freesound.org/people/SEF7/sounds/701330/) |
@@ -142,16 +142,16 @@ Nommage : `categorie_nom_variante.ogg` (préfixes `amb_`, `girl_`, `tango_`, `en
 | `enemy_radio_squelch_01.ogg` | 0.2 s | -19.7 | Talkie-walkie : fin de transmission (squelch) | [JovianSounds – « Radio Sign Off / Squelch »](https://freesound.org/people/JovianSounds/sounds/524205/) |
 | `enemy_radio_squelch_02.ogg` | 0.4 s | -21.7 | Talkie-walkie : relâchement du bouton | [LukaCafuka – « Walkie-talkie end of transmission »](https://freesound.org/people/LukaCafuka/sounds/760245/) |
 | `enemy_radio_squelch_03.ogg` | 0.2 s | -11.9 | Talkie-walkie : bip « roger » + coupure | [bruce965 – « Walkie Talkie - Roger Beep »](https://freesound.org/people/bruce965/sounds/321906/) |
-| `enemy_bigdog_bark_01.ogg` | 0.7 s | -14.9 | Gros chien (saint-bernard) : aboiement | [Primitv094 – « San Bernard dog bark »](https://freesound.org/people/Primitv094/sounds/784914/) |
+| `enemy_bigdog_bark_01.ogg` | 0.6 s | -14.9 | Gros chien (saint-bernard) : aboiement | [Primitv094 – « San Bernard dog bark »](https://freesound.org/people/Primitv094/sounds/784914/) |
 | `enemy_bigdog_bark_02.ogg` | 0.8 s | -15.8 | Gros chien (saint-bernard) : aboiement | [Primitv094 – « San Bernard dog bark »](https://freesound.org/people/Primitv094/sounds/784914/) |
 | `enemy_bigdog_bark_03.ogg` | 1.0 s | -12.0 | Chien agressif : aboiement furieux | [ivolipa – « Dog_Bark_Agressive.wav »](https://freesound.org/people/ivolipa/sounds/332176/) |
-| `enemy_bigdog_bark_04.ogg` | 1.4 s | -12.0 | Chien agressif : aboiement | [ivolipa – « Agressive_Dog_Barks.wav »](https://freesound.org/people/ivolipa/sounds/332173/) |
+| `enemy_bigdog_bark_04.ogg` | 1.5 s | -12.0 | Chien agressif : aboiement | [ivolipa – « Agressive_Dog_Barks.wav »](https://freesound.org/people/ivolipa/sounds/332173/) |
 | `enemy_bigdog_growl_01.ogg` | 2.4 s | -12.1 | Chien : aboiement et grognement | [abhisheky948 – « Animal Dog Bark And Growl 01.wav »](https://freesound.org/people/abhisheky948/sounds/625501/) |
 | `enemy_bigdog_angry_01.ogg` | 13.3 s | -14.3 | Chien très agressif : grognements et aboiements en continu | [CmdRobot – « Angry Dog »](https://freesound.org/people/CmdRobot/sounds/439535/) |
-| `enemy_chain_01.ogg` | 0.6 s | -19.3 | Cliquetis de chaîne | [nettimato – « chain »](https://freesound.org/people/nettimato/sounds/387240/) |
-| `enemy_chain_02.ogg` | 0.5 s | -21.5 | Cliquetis de chaîne | [nettimato – « chain »](https://freesound.org/people/nettimato/sounds/387240/) |
+| `enemy_chain_01.ogg` | 0.6 s | -19.4 | Cliquetis de chaîne | [nettimato – « chain »](https://freesound.org/people/nettimato/sounds/387240/) |
+| `enemy_chain_02.ogg` | 0.4 s | -21.6 | Cliquetis de chaîne | [nettimato – « chain »](https://freesound.org/people/nettimato/sounds/387240/) |
 | `enemy_chain_03.ogg` | 2.5 s | -18.1 | Chaîne secouée dans les mains | [georgesavic – « Chain rattling »](https://freesound.org/people/georgesavic/sounds/593458/) |
-| `enemy_cage_rattle_01.ogg` | 1.0 s | -21.9 | Cage métallique secouée | [Chuksums – « metal_cage_rattle »](https://freesound.org/people/Chuksums/sounds/768294/) |
+| `enemy_cage_rattle_01.ogg` | 1.0 s | -22.3 | Cage métallique secouée | [Chuksums – « metal_cage_rattle »](https://freesound.org/people/Chuksums/sounds/768294/) |
 | `enemy_cage_rattle_02.ogg` | 1.0 s | -27.4 | Cage d'animal qui cliquette | [vestibule-door – « jangling pet cage.wav »](https://freesound.org/people/vestibule-door/sounds/669705/) |
 | `enemy_cage_hit_01.ogg` | 2.0 s | -12.5 | Coup sur une cage | [Breviceps – « Hit cage »](https://freesound.org/people/Breviceps/sounds/458963/) |
 | `enemy_cage_hit_02.ogg` | 1.3 s | -16.3 | Coup sur une cage | [Breviceps – « Hit cage »](https://freesound.org/people/Breviceps/sounds/458963/) |
@@ -161,9 +161,9 @@ Nommage : `categorie_nom_variante.ogg` (préfixes `amb_`, `girl_`, `tango_`, `en
 
 | Fichier | Durée | LUFS | Description | Source |
 |---|---|---|---|---|
-| `vehicle_van_idle_01.ogg` | 36.0 s (boucle) | -12.4 | Camionnette diesel au ralenti, proche (boucle) | [kyles – « engine idle van diesel exhaust CBC microwave truck back2 close.flac »](https://freesound.org/people/kyles/sounds/637516/) |
+| `vehicle_van_idle_01.ogg` | 36.0 s (boucle) | -12.5 | Camionnette diesel au ralenti, proche (boucle) | [kyles – « engine idle van diesel exhaust CBC microwave truck back2 close.flac »](https://freesound.org/people/kyles/sounds/637516/) |
 | `vehicle_van_idle_02.ogg` | 31.0 s (boucle) | -12.4 | Camionnette diesel au ralenti, à côté (boucle) | [kyles – « engine idle van diesel exhaust CBC microwave truck side4 nearby.flac »](https://freesound.org/people/kyles/sounds/453995/) |
-| `vehicle_van_idle_03.ogg` | 20.0 s (boucle) | -12.5 | Ford Transit au ralenti (boucle) | [joeffl – « Van Engine Start then Idle »](https://freesound.org/people/joeffl/sounds/842194/) |
+| `vehicle_van_idle_03.ogg` | 20.0 s (boucle) | -12.4 | Ford Transit au ralenti (boucle) | [joeffl – « Van Engine Start then Idle »](https://freesound.org/people/joeffl/sounds/842194/) |
 | `vehicle_van_start_01.ogg` | 8.0 s | -23.2 | Ford Transit : portière, démarrage | [joeffl – « Van Engine Start then Idle »](https://freesound.org/people/joeffl/sounds/842194/) |
 | `vehicle_van_accel_01.ogg` | 16.0 s | -21.1 | Camion : démarrage et départ | [kyles – « auto truck real start and drive pull away through mud.flac »](https://freesound.org/people/kyles/sounds/637197/) |
 | `vehicle_van_accel_02.ogg` | 10.5 s | -20.6 | Véhicule qui accélère depuis l'arrêt | [AndrewAlexander – « car_accelerate.wav »](https://freesound.org/people/AndrewAlexander/sounds/369048/) |
@@ -185,7 +185,7 @@ Nommage : `categorie_nom_variante.ogg` (préfixes `amb_`, `girl_`, `tango_`, `en
 | Fichier | Durée | LUFS | Description | Source |
 |---|---|---|---|---|
 | `object_streetlight_buzz_01.ogg` | 19.0 s (boucle) | -12.0 | Ampoule extérieure qui bourdonne (boucle) | [Nox_Sound – « Foley_Mechanism_Light_Buzz_Short_Loop_Mono_DR05.wav »](https://freesound.org/people/Nox_Sound/sounds/553075/) |
-| `object_streetlight_buzz_02.ogg` | 28.5 s (boucle) | -13.1 | Néon qui grésille et clignote (boucle) | [LudwigMueller – « FXLM neon lights flicker bathroom.wav »](https://freesound.org/people/LudwigMueller/sounds/202612/) |
+| `object_streetlight_buzz_02.ogg` | 28.5 s (boucle) | -13.2 | Néon qui grésille et clignote (boucle) | [LudwigMueller – « FXLM neon lights flicker bathroom.wav »](https://freesound.org/people/LudwigMueller/sounds/202612/) |
 | `object_streetlight_flicker_01.ogg` | 10.0 s | -15.7 | Néon défectueux : starter qui claque puis bourdonnement | [EverydaySounds – « Faulty Fluorescent Light Starter & Hum.wav »](https://freesound.org/people/EverydaySounds/sounds/125064/) |
 | `object_breaker_01.ogg` | 0.9 s | -20.2 | Gros disjoncteur industriel | [EchoCinematics – « Kill Switch (Large Breaker Switch) .WAV »](https://freesound.org/people/EchoCinematics/sounds/131599/) |
 | `object_breaker_02.ogg` | 0.5 s | -24.4 | Disjoncteur unipolaire | [sribubba – « Circuit Breaker 1 SP.wav »](https://freesound.org/people/sribubba/sounds/130152/) |
@@ -196,12 +196,12 @@ Nommage : `categorie_nom_variante.ogg` (préfixes `amb_`, `girl_`, `tango_`, `en
 | `object_gate_01.ogg` | 2.7 s | -13.5 | Grille métallique qui s'ouvre | [thomasanthony321 – « Metal gate opening.WAV »](https://freesound.org/people/thomasanthony321/sounds/682776/) |
 | `object_gate_02.ogg` | 4.5 s | -15.1 | Grand portail métallique rouillé : grincement, cliquetis | [kyles – « gate big rusty metal door garage open heavy creak rattle.flac »](https://freesound.org/people/kyles/sounds/637583/) |
 | `object_gate_03.ogg` | 1.2 s | -21.1 | Portail en fer qui se ferme | [launemax – « Open and Close an iron gate »](https://freesound.org/people/launemax/sounds/274767/) |
-| `object_fence_rattle_01.ogg` | 4.2 s | -23.4 | Grillage secoué | [Starvolt – « Fence Rattle 1 Front.wav »](https://freesound.org/people/Starvolt/sounds/189220/) |
+| `object_fence_rattle_01.ogg` | 4.2 s | -23.2 | Grillage secoué | [Starvolt – « Fence Rattle 1 Front.wav »](https://freesound.org/people/Starvolt/sounds/189220/) |
 | `object_metal_creak_01.ogg` | 3.1 s | -18.5 | Long grincement métallique (tôle) | [LoafDV – « Long Metal Creak »](https://freesound.org/people/LoafDV/sounds/238289/) |
 | `object_metal_creak_02.ogg` | 3.1 s | -24.2 | Grincement de métal | [ingudios – « Metal Creak 4.wav »](https://freesound.org/people/ingudios/sounds/119468/) |
 | `object_metal_creak_03.ogg` | 10.2 s | -14.1 | Long grincement de métal | [AyaDrevis – « Long Metal creaking »](https://freesound.org/people/AyaDrevis/sounds/878048/) |
-| `object_lift_run_01.ogg` | 23.0 s (boucle) | -12.4 | Vieux monte-charge en marche (boucle) | [joshs – « 080223-002-freight-elevator.wav »](https://freesound.org/people/joshs/sounds/203392/) |
-| `object_lift_run_02.ogg` | 21.0 s (boucle) | -12.4 | Monte-charge rouillé qui descend (boucle) | [XfiXy8 – « Creaky Elevator Descending.wav »](https://freesound.org/people/XfiXy8/sounds/467284/) |
+| `object_lift_run_01.ogg` | 23.0 s (boucle) | -12.2 | Vieux monte-charge en marche (boucle) | [joshs – « 080223-002-freight-elevator.wav »](https://freesound.org/people/joshs/sounds/203392/) |
+| `object_lift_run_02.ogg` | 21.0 s (boucle) | -12.3 | Monte-charge rouillé qui descend (boucle) | [XfiXy8 – « Creaky Elevator Descending.wav »](https://freesound.org/people/XfiXy8/sounds/467284/) |
 | `object_lift_full_01.ogg` | 34.9 s | -21.3 | Vieux monte-charge : portes, trajet, arrêt | [zaphod1984 – « Freight Elevator »](https://freesound.org/people/zaphod1984/sounds/186731/) |
 | `object_bridge_creak_01.ogg` | 2.2 s | -16.8 | Bois qui craque | [Breviceps – « Creaking Wood »](https://freesound.org/people/Breviceps/sounds/456814/) |
 | `object_bridge_creak_02.ogg` | 0.7 s | -17.5 | Planche qui craque sous le pas | [Rudmer_Rotteveel – « Wood Creak Single V10 »](https://freesound.org/people/Rudmer_Rotteveel/sounds/506665/) |
@@ -213,7 +213,7 @@ Nommage : `categorie_nom_variante.ogg` (préfixes `amb_`, `girl_`, `tango_`, `en
 | `object_splash_01.ogg` | 1.9 s | -17.2 | Plouf : pierre qui tombe dans l'eau | [petenice – « SPLASH.wav »](https://freesound.org/people/petenice/sounds/9508/) |
 | `object_splash_02.ogg` | 2.1 s | -21.8 | Plouf : quelque chose de gros tombe à l'eau | [egomassive – « Splash.ogg »](https://freesound.org/people/egomassive/sounds/536740/) |
 | `object_splash_03.ogg` | 2.8 s | -17.5 | Plouf : corps qui tombe dans l'eau | [genel – « splash_1.wav »](https://freesound.org/people/genel/sounds/482953/) |
-| `object_stream_01.ogg` | 31.0 s (boucle) | -13.0 | Petit ruisseau, éclaboussures détaillées (boucle) | [kyles – « river small brook stream with rolling splashy good detail.flac »](https://freesound.org/people/kyles/sounds/454155/) |
+| `object_stream_01.ogg` | 31.0 s (boucle) | -12.4 | Petit ruisseau, éclaboussures détaillées (boucle) | [kyles – « river small brook stream with rolling splashy good detail.flac »](https://freesound.org/people/kyles/sounds/454155/) |
 | `object_stream_02.ogg` | 31.0 s (boucle) | -12.5 | Ruisseau qui gargouille (boucle) | [Garuda1982 – « natural brook gurgling »](https://freesound.org/people/Garuda1982/sounds/639128/) |
 | `object_stream_03.ogg` | 31.0 s (boucle) | -12.5 | Ruisseau qui coule (boucle) | [dannydandanshababaloo – « Kedron Brook Running Stream.wav »](https://freesound.org/people/dannydandanshababaloo/sounds/593183/) |
 
