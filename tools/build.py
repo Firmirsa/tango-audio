@@ -113,6 +113,21 @@ def layers_of(e):
     return e.get("layers") or [{k: v for k, v in e.items() if k in ("src", "start", "end", "event", "rel", "gap", "tail", "af", "gain")}]
 
 
+def limit_to(src, dst, gain, lim_db, loop):
+    f = (f"volume={gain:.2f}dB,aresample={SR * 4},"
+         f"alimiter=limit={10 ** (lim_db / 20):.4f}:attack=5:release=200:level=disabled,aresample={SR}")
+    if not loop:
+        run(["ffmpeg", "-y", "-v", "error", "-i", src, "-af", f, "-c:a", "pcm_f32le", dst])
+        return
+    # Limit three back-to-back copies and keep exactly the middle period: the limiter state and its
+    # look-ahead delay are then identical on both sides of the loop point, so the seam stays seamless.
+    n = int(run(["ffprobe", "-v", "error", "-select_streams", "a:0", "-show_entries", "stream=duration_ts",
+                 "-of", "csv=p=0", src]).stdout)
+    fc = (f"[0:a]asplit=3[a][b][c];[a][b][c]concat=n=3:v=0:a=1,{f},"
+          f"atrim=start_sample={n}:end_sample={2 * n},asetpts=PTS-STARTPTS[o]")
+    run(["ffmpeg", "-y", "-v", "error", "-i", src, "-filter_complex", fc, "-map", "[o]", "-c:a", "pcm_f32le", dst])
+
+
 def build_entry(e, tmp):
     k = KINDS[e["kind"]]
     out = os.path.join(AUDIO, e["out"])
@@ -176,15 +191,19 @@ def build_entry(e, tmp):
         run(["ffmpeg", "-y", "-v", "error", "-i", s1, "-af", ",".join(f), "-c:a", "pcm_f32le", s2])
     else:
         # beds and loops: gentle 4x-oversampled limiter (approximates true-peak limiting),
-        # re-measured and corrected until it is within 0.5 LU so the result lands on the LUFS target
+        # re-measured and corrected until it is within 0.5 LU of the target and under the ceiling
+        lim = CEIL_DB
         for _ in range(6):
-            f = [f"volume={gain:.2f}dB", f"aresample={SR * 4}",
-                 f"alimiter=limit={10 ** (CEIL_DB / 20):.4f}:attack=5:release=200:level=disabled", f"aresample={SR}"]
-            run(["ffmpeg", "-y", "-v", "error", "-i", s1, "-af", ",".join(f), "-c:a", "pcm_f32le", s2])
-            got, _ = loudness(s2)
-            if abs(got - target) < 0.5:
+            limit_to(s1, s2, gain, lim, k["loop"])
+            got, tp = loudness(s2)
+            if abs(got - target) < 0.5 and tp <= CEIL_DB:
                 break
             gain += 1.5 * (target - got)
+            lim -= max(0.0, tp - CEIL_DB)
+        if tp > CEIL_DB:
+            s4 = os.path.join(tmp, "s4.wav")
+            run(["ffmpeg", "-y", "-v", "error", "-i", s2, "-af", f"volume={CEIL_DB - tp:.2f}dB", "-c:a", "pcm_f32le", s4])
+            s2 = s4
 
     run(["ffmpeg", "-y", "-v", "error", "-i", s2, "-ar", str(SR), "-ac", str(k["ch"]), "-c:a", "libvorbis",
          "-q:a", "6", "-map_metadata", "-1", out])
