@@ -63,18 +63,19 @@ def detect_events(path, rel=30.0, gap=0.12, minlen=0.05):
     x = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", path, "-ac", "1", "-ar", "22050",
                                       "-f", "f32le", "-"], capture_output=True).stdout, np.float32)
     h = 220
+    w = h / 22050  # window length in seconds (~10 ms)
     n = len(x) // h
     db = 10 * np.log10(np.mean(x[: n * h].reshape(n, h) ** 2, axis=1) + 1e-12)
     on = db > db.max() - rel
-    g = int(gap / 0.01)
+    g = int(gap / w)
     ev, i = [], 0
     while i < n:
         if on[i]:
             j = i
             while j < n and on[j:j + g].any():
                 j += 1
-            if (j - i) * 0.01 >= minlen:
-                ev.append((i * 0.01, j * 0.01))
+            if (j - i) * w >= minlen:
+                ev.append((i * w, j * w))
             i = j
         else:
             i += 1
